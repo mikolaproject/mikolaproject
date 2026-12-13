@@ -2,19 +2,19 @@
 
 Multi-disciplinary engineer bridging **Enterprise Project Management (SAP PPM / PS)** with modern **Web Architecture**, **AI Automation**, and **Cross-Platform Game Development**. Focused on scalable systems, clean architecture, and end-to-end process automation.
 
-- 🔭 Currently building: **[mikola.dev](https://mikola.dev)** — Drupal 11 architecture with Mercury Theme (SDC / Tailwind CSS)
-- 🌍 Based in: Warsaw, Poland
-- 🗣️ Languages: **English** (Primary), Polish, Ukrainian, Belarusian, Russian
-- 📫 Contact: [mikola.dev](https://mikola.dev)
+🔭 Currently building: **[mikola.dev](https://mikola.dev)** — Drupal 11 architecture with Mercury Theme (SDC / Tailwind CSS)<br>
+🌍 Based in: Warsaw, Poland)<br>
+🗣️ Languages: **English** (Primary), Polish, Ukrainian, Belarusian, Russian)<br>
+📫 Contact: [mikola.dev](https://mikola.dev)
 
 ---
 
 ### Core Domains
 
-- 🏢 **Enterprise Systems & ERP Architecture:** Extensive experience with **SAP PPM** (Portfolio & Project Management), **SAP PS** (Project System), **IFS Applications**, and **1C:Enterprise** — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.
-- 🌐 **Enterprise Web & CMS:** Architecting high-load portals and multi-language platforms on **Drupal 11**, **PHP**, and **JavaScript** using Single Directory Components (SDC).
-- 🤖 **AI Agents & Media Automation:** Building autonomous **Python** agents, bots, and content-processing pipelines for **Telegram** and **YouTube** APIs.
-- 🎮 **Cross-Platform Mobile Game Dev:** Developing 2D/3D mobile games and shared business/game logic using **Kotlin Multiplatform (KMP)** and **Godot Engine**.
+🏢 **Enterprise Systems & ERP Architecture:** Extensive experience with **SAP PPM** (Portfolio & Project Management), **SAP PS** (Project System), **IFS Applications**, and **1C:Enterprise** — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.)<br>
+🌐 **Enterprise Web & CMS:** Architecting high-load portals and multi-language platforms on **Drupal 11**, **PHP**, and **JavaScript** using Single Directory Components (SDC).)<br>
+🤖 **AI Agents & Media Automation:** Building autonomous **Python** agents, bots, and content-processing pipelines for **Telegram** and **YouTube** APIs.)<br>
+🎮 **Cross-Platform Mobile Game Dev:** Developing 2D/3D mobile games and shared business/game logic using **Kotlin Multiplatform (KMP)** and **Godot Engine**.
 
 ---
 
