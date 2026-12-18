@@ -3,7 +3,7 @@
 Multi-disciplinary engineer bridging **Enterprise Project Management (SAP PPM / PS)** with modern **Web Architecture**, **AI Automation**, and **Cross-Platform Game Development**. Focused on scalable systems, clean architecture, and end-to-end process automation.
 
 🔭 Currently building: **[mikola.dev](https://mikola.dev)** — Drupal 11 architecture with Mercury Theme (SDC / Tailwind CSS)<br>
-🌍 Based in: Warsaw, Poland)<br>
+🌍 Based in: Warsaw, Poland<br>
 🗣️ Languages: **English** (Primary), Polish, Ukrainian, Belarusian, Russian)<br>
 📫 Contact: [mikola.dev](https://mikola.dev)
 
