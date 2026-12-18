@@ -4,7 +4,7 @@ Multi-disciplinary engineer bridging **Enterprise Project Management (SAP PPM / 
 
 🔭 Currently building: **[mikola.dev](https://mikola.dev)** — Drupal 11 architecture with Mercury Theme (SDC / Tailwind CSS)<br>
 🌍 Based in: Warsaw, Poland<br>
-🗣️ Languages: **English** (Primary), Polish, Ukrainian, Belarusian, Russian)<br>
+🗣️ Languages: **English** (Primary), Polish, Ukrainian, Belarusian, Russian<br>
 📫 Contact: [mikola.dev](https://mikola.dev)
 
 ---
