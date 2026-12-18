@@ -11,10 +11,17 @@ Multi-disciplinary engineer bridging **Enterprise Project Management (SAP PPM / 
 
 ### Core Domains
 
-🏢 **Enterprise Systems & ERP Architecture:** Extensive experience with **SAP PPM** (Portfolio & Project Management), **SAP PS** (Project System), **IFS Applications**, and **1C:Enterprise** — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.)<br>
-🌐 **Enterprise Web & CMS:** Architecting high-load portals and multi-language platforms on **Drupal 11**, **PHP**, and **JavaScript** using Single Directory Components (SDC).)<br>
-🤖 **AI Agents & Media Automation:** Building autonomous **Python** agents, bots, and content-processing pipelines for **Telegram** and **YouTube** APIs.)<br>
-🎮 **Cross-Platform Mobile Game Dev:** Developing 2D/3D mobile games and shared business/game logic using **Kotlin Multiplatform (KMP)** and **Godot Engine**.
+🏢 Enterprise Systems & ERP Architecture: Extensive experience with SAP PPM (Portfolio & Project Management), SAP PS (Project System), IFS ERP, and 1C:Enterprise — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.
+
+🌐 Enterprise Web & CMS: Architecting high-load portals and multi-language platforms on Drupal 11, PHP 8.3+, React, and TypeScript using Single Directory Components (SDC).
+
+🤖 AI Agents, Desktop/PWA & Browser Automation: Building autonomous Python agents, Tauri 2.0 (Rust + TypeScript) desktop/PWA tools, Chrome Extensions (Manifest V3), and modular local-first platforms.
+
+🎮 Cross-Platform Mobile Game Dev: Developing 2D/3D mobile games and shared business/game logic using Kotlin Multiplatform (KMP) and Godot Engine.
+
+Featured Open Source
+
+🚀 Open AI Dir Platform — Modular, local-first live production platform & OBS-invisible HUD teleprompter with voice tracking, browser autopilot, video timeline control (.aid Markdown format), and sandboxed plugin Event Bus.
 
 ---
 
