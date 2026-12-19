@@ -11,17 +11,31 @@ Multi-disciplinary engineer bridging **Enterprise Project Management (SAP PPM / 
 
 ### Core Domains
 
-🏢 Enterprise Systems & ERP Architecture: Extensive experience with SAP PPM (Portfolio & Project Management), SAP PS (Project System), IFS ERP, and 1C:Enterprise — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.
+🏢 **Enterprise Systems & ERP Architecture:** Extensive experience with **SAP PPM** (Portfolio & Project Management), **SAP PS** (Project System), **IFS Applications**, and **1C:Enterprise** — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.<br>
+🌐 **Enterprise Web & CMS:** Architecting high-load portals and multi-language platforms on **Drupal 11**, **PHP**, and **JavaScript** using Single Directory Components (SDC).<br>
+🤖 **AI Agents & Desktop/PWA Orchestration:** Building autonomous **Python** agents, **Tauri (Rust + TypeScript)** desktop tools, and modular local-first platforms.<br>
+🎮 **Cross-Platform Mobile Game Dev:** Developing 2D/3D mobile games and shared logic using **Kotlin Multiplatform (KMP)** and **Godot Engine**.
 
-🌐 Enterprise Web & CMS: Architecting high-load portals and multi-language platforms on Drupal 11, PHP 8.3+, React, and TypeScript using Single Directory Components (SDC).
+---
 
-🤖 AI Agents, Desktop/PWA & Browser Automation: Building autonomous Python agents, Tauri 2.0 (Rust + TypeScript) desktop/PWA tools, Chrome Extensions (Manifest V3), and modular local-first platforms.
+### Featured Open Source
 
-🎮 Cross-Platform Mobile Game Dev: Developing 2D/3D mobile games and shared business/game logic using Kotlin Multiplatform (KMP) and Godot Engine.
+🚀 **[Open AI Dir Platform](https://github.com)** — Modular, local-first live production platform & OBS-invisible HUD teleprompter with voice tracking, browser autopilot, video timeline control (`.aid` Markdown format), and sandboxed plugin Event Bus.
+Core Domains
 
-Featured Open Source
+🏢 **Enterprise Systems & ERP Architecture**: Extensive experience with SAP PPM (Portfolio & Project Management), SAP PS (Project System), IFS ERP, and 1C:Enterprise — structuring complex project lifecycles, resource planning, budgeting, and cross-system integrations.
 
-🚀 Open AI Dir Platform — Modular, local-first live production platform & OBS-invisible HUD teleprompter with voice tracking, browser autopilot, video timeline control (.aid Markdown format), and sandboxed plugin Event Bus.
+🌐 **Enterprise Web & CMS**: Architecting high-load portals and multi-language platforms on Drupal 11, PHP 8.3+, React, and TypeScript using Single Directory Components (SDC).
+
+🤖 **AI Agents, Desktop/PWA & Browser Automation**: Building autonomous Python agents, Tauri 2.0 (Rust + TypeScript) desktop/PWA tools, Chrome Extensions (Manifest V3), and modular local-first platforms.
+
+🎮 **Cross-Platform Mobile Game Dev**: Developing 2D/3D mobile games and shared business/game logic using Kotlin Multiplatform (KMP) and Godot Engine.
+
+---
+
+### Featured Open Source
+
+🚀 **Open AI Dir Platform** — Modular, local-first live production platform & OBS-invisible HUD teleprompter with voice tracking, browser autopilot, video timeline control (.aid Markdown format), and sandboxed plugin Event Bus.
 
 ---
 
